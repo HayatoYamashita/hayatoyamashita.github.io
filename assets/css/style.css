@@ -1,0 +1,198 @@
+/* ---------- Theme ---------- */
+/* Light theme (default). */
+:root {
+  --bg: #ffffff;
+  --text: #2b2f33;
+  --muted: #6b7178;
+  --border: #e4e7eb;
+  --accent: #8cc4ec;       /* light blue for lines */
+  --accent-text: #2f7cbf;  /* readable light blue for text (links, News dates) */
+  --max-width: 860px;
+  --bar-height: 56px;
+  --font: "Inter", "Noto Sans JP", system-ui, -apple-system, "Segoe UI",
+    "Hiragino Sans", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+}
+
+/* Dark theme follows the OS setting. */
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #17191c;
+    --text: #dfe2e6;
+    --muted: #9aa1a9;
+    --border: #33373c;
+    --accent: #5a8fb8;       /* softer line so it doesn't glare */
+    --accent-text: #8cc8f2;  /* light blue that stays readable on dark */
+  }
+}
+
+/* Japanese pages prefer Noto Sans JP for all text. */
+html[lang="ja"] {
+  --font: "Noto Sans JP", "Inter", system-ui, -apple-system,
+    "Hiragino Sans", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+}
+
+/* ---------- Base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 16px;
+  line-height: 1.75;
+  overflow-wrap: break-word;
+}
+
+a { color: var(--accent-text); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.item-link { white-space: nowrap; }
+
+/* ---------- Top bar ---------- */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--bg);
+  border-bottom: 2px solid var(--accent);
+}
+
+.topbar-inner {
+  max-width: var(--max-width);
+  height: var(--bar-height);
+  margin: 0 auto;
+  padding: 0 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.site-name {
+  font-weight: 600;
+  color: var(--text);
+  white-space: nowrap;
+  margin-right: auto;
+}
+.site-name:hover { text-decoration: none; }
+
+.nav { display: flex; gap: 1.25rem; }
+.nav a { color: var(--text); font-size: .95rem; }
+.nav a:hover { color: var(--accent-text); text-decoration: none; }
+
+.lang-switch { display: flex; gap: .4rem; font-size: .9rem; color: var(--muted); white-space: nowrap; }
+.lang-switch a { color: var(--muted); }
+.lang-switch a[aria-current="true"] { color: var(--text); font-weight: 600; }
+.lang-switch a:hover { color: var(--text); text-decoration: none; }
+
+.menu-button {
+  display: none;
+  padding: .25rem .5rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: .9rem;
+  cursor: pointer;
+}
+
+/* ---------- Layout ---------- */
+main {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem 4rem;
+}
+
+section { scroll-margin-top: calc(var(--bar-height) + 1rem); }
+section + section { margin-top: 3rem; }
+
+h2 {
+  margin: 0 0 1.25rem;
+  padding-bottom: .35rem;
+  font-size: 1.35rem;
+  font-weight: 600;
+  border-bottom: 2px solid var(--accent);
+}
+
+.subheading {
+  margin: 1.75rem 0 .75rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+.subheading:first-child { margin-top: 0; }
+
+/* ---------- Profile ---------- */
+.profile-name { margin: 0 0 .5rem; font-size: 1.9rem; font-weight: 600; line-height: 1.4; }
+.profile-affiliation, .profile-email { margin: 0; }
+.profile-email { color: var(--muted); }
+
+/* ---------- Date rows (News, Talks, Awards, Career) ---------- */
+.rows { list-style: none; margin: 0; padding: 0; }
+.row { display: flex; gap: 1.25rem; padding: .4rem 0; }
+.row-date {
+  flex: 0 0 4.5rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.row-body { flex: 1; min-width: 0; }
+
+#news .row-date { color: var(--accent-text); }
+#career .row-date { flex-basis: 8.5rem; }
+
+.award-name { font-weight: 500; }
+.award-paper { color: var(--muted); font-size: .95rem; }
+
+/* ---------- Show more ---------- */
+.show-more {
+  margin-top: .75rem;
+  padding: .3rem .9rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: .9rem;
+  cursor: pointer;
+}
+.show-more:hover { border-color: var(--muted); }
+.papers + .show-more { margin-top: 0; }
+
+/* ---------- Publications ---------- */
+.papers { margin: 0; padding-left: 1.5rem; }
+.paper { margin-bottom: .75rem; padding-left: .25rem; }
+.paper-title { font-weight: 500; }
+.paper-venue { font-style: italic; }
+html[lang="ja"] .paper-venue { font-style: normal; }
+
+/* ---------- Small screens ---------- */
+@media (max-width: 680px) {
+  body { font-size: 15px; }
+  main { padding-top: 1.75rem; }
+  .profile-name { font-size: 1.5rem; }
+
+  .topbar-inner { gap: 1rem; }
+  .menu-button { display: block; }
+  .nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    gap: 0;
+    padding: .5rem 1.25rem;
+    background: var(--bg);
+    border-bottom: 1px solid var(--border);
+  }
+  .nav.open { display: flex; }
+  .nav a { padding: .5rem 0; }
+
+  /* Stack the date above the content. */
+  .row { flex-direction: column; gap: 0; padding: .5rem 0; }
+  .row-date { flex-basis: auto !important; font-size: .9rem; }
+}

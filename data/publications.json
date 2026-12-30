@@ -1,0 +1,112 @@
+{
+  "categories": [
+    {
+      "id": "international",
+      "label": {
+        "en": "International Conferences",
+        "ja": "国際会議"
+      }
+    },
+    {
+      "id": "domestic",
+      "label": {
+        "en": "Domestic Conferences",
+        "ja": "国内会議"
+      },
+      "showIn": [
+        "ja"
+      ]
+    }
+  ],
+  "papers": [
+    {
+      "category": "international",
+      "date": "2027",
+      "authors": [
+        "Hayato Yamashita",
+        "Hayato Kimura",
+        "Atsushi Tanaka",
+        "Takanori Isobe"
+      ],
+      "title": "Sowing Discord: Exploiting the Lack of Key Commitment in E2EE Group RTC",
+      "venue": "IEEE Symposium on Security and Privacy (IEEE S&P 2027)",
+      "link": "https://www.computer.org/csdl/proceedings-article/sp/2027/553600a054/2lvCU8eNI88"
+    },
+    {
+      "category": "domestic",
+      "date": "2026-10",
+      "authors": {
+        "en": [
+          "Hayato Yamashita",
+          "Hayato Kimura",
+          "Atsushi Tanaka",
+          "Takanori Isobe"
+        ],
+        "ja": [
+          "山下 勇斗",
+          "木村 隼人",
+          "田中 篤",
+          "五十部 孝典"
+        ]
+      },
+      "title": {
+        "en": "One Ciphertext, Two Views: Video Injection Attacks on Discord Group Calls",
+        "ja": "One Ciphertext, Two Views: Discordのグループ通話における映像注入攻撃"
+      },
+      "venue": {
+        "en": "Computer Security Symposium 2026 (CSS 2026)",
+        "ja": "コンピュータセキュリティシンポジウム2026（CSS 2026）"
+      }
+    },
+    {
+      "category": "domestic",
+      "date": "2026-10",
+      "authors": {
+        "en": [
+          "Hayato Kimura",
+          "Hayato Yamashita",
+          "Takanori Isobe"
+        ],
+        "ja": [
+          "木村 隼人",
+          "山下 勇斗",
+          "五十部 孝典"
+        ]
+      },
+      "title": {
+        "en": "Design of Efficient Symmetric-Key Covert Communication Exploiting the Non-Key-Committing Property of AEAD",
+        "ja": "AEADの非鍵コミット性を利用した効率的な共通鍵型秘密通信の設計"
+      },
+      "venue": {
+        "en": "Computer Security Symposium 2026 (CSS 2026)",
+        "ja": "コンピュータセキュリティシンポジウム2026（CSS 2026）"
+      }
+    },
+    {
+      "category": "domestic",
+      "date": "2026-01",
+      "authors": {
+        "en": [
+          "Hayato Yamashita",
+          "Atsushi Tanaka",
+          "Hayato Kimura",
+          "Takanori Isobe"
+        ],
+        "ja": [
+          "山下 勇斗",
+          "田中 篤",
+          "木村 隼人",
+          "五十部 孝典"
+        ]
+      },
+      "title": {
+        "en": "Malicious Audio Playback Attacks on Discord's End-to-End Encryption Exploiting the Lack of Key Commitment",
+        "ja": "鍵コミット性欠如を利用したDiscordのエンドツーエンド暗号化に対する不正音声再生攻撃"
+      },
+      "venue": {
+        "en": "The 2026 Symposium on Cryptography and Information Security (SCIS 2026)",
+        "ja": "2026年 暗号と情報セキュリティシンポジウム（SCIS 2026）"
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+[
+  {
+    "date": "2026-12",
+    "text": {
+      "en": "Our talk \"One Ciphertext, Two Views: A Real-Time Key-Commitment Attack on Discord's E2EE Group Calls\" has been accepted to RWC 2027.",
+      "ja": "講演「One Ciphertext, Two Views: A Real-Time Key-Commitment Attack on Discord's E2EE Group Calls」が RWC 2027 に採択されました。"
+    }
+  },
+  {
+    "date": "2026-11",
+    "text": {
+      "en": "I gave an invited talk \"One Ciphertext, Two Views: Key-Commitment Attacks on Discord's Group Calls\" at IWSEC 2026.",
+      "ja": "IWSEC 2026 にて招待講演「One Ciphertext, Two Views: Key-Commitment Attacks on Discord's Group Calls」を行いました。"
+    }
+  },
+  {
+    "date": "2026-10",
+    "text": {
+      "en": "Our papers \"One Ciphertext, Two Views: Video Injection Attacks on Discord Group Calls (One Ciphertext, Two Views: Discordのグループ通話における映像注入攻撃)\" and \"Design of Efficient Symmetric-Key Covert Communication Exploiting the Non-Key-Committing Property of AEAD (AEADの非鍵コミット性を利用した効率的な共通鍵型秘密通信の設計)\" received the Best Paper Award and the Encouragement Award, respectively, at CSS 2026.",
+      "ja": "CSS 2026 にて、論文「One Ciphertext, Two Views: Discordのグループ通話における映像注入攻撃」が最優秀論文賞を、論文「AEADの非鍵コミット性を利用した効率的な共通鍵型秘密通信の設計」が奨励賞を受賞しました。"
+    },
+    "showIn": [
+      "ja"
+    ]
+  },
+  {
+    "date": "2026-10",
+    "text": {
+      "en": "We presented two papers at CSS 2026.",
+      "ja": "CSS 2026 にて論文2件を発表しました。"
+    },
+    "showIn": [
+      "ja"
+    ]
+  },
+  {
+    "date": "2026-09",
+    "text": {
+      "en": "Our paper \"Sowing Discord: Exploiting the Lack of Key Commitment in E2EE Group RTC\" has been accepted to IEEE S&P 2027.",
+      "ja": "論文「Sowing Discord: Exploiting the Lack of Key Commitment in E2EE Group RTC」が IEEE S&P 2027 に採録されました。"
+    }
+  },
+  {
+    "date": "2026-05",
+    "text": {
+      "en": "Our paper \"Malicious Audio Playback Attacks on Discord's End-to-End Encryption Exploiting the Lack of Key Commitment (鍵コミット性欠如を利用したDiscordのエンドツーエンド暗号化に対する不正音声再生攻撃)\" received the SCIS Paper Award.",
+      "ja": "論文「鍵コミット性欠如を利用したDiscordのエンドツーエンド暗号化に対する不正音声再生攻撃」が SCIS論文賞を受賞しました。"
+    },
+    "showIn": [
+      "ja"
+    ]
+  },
+  {
+    "date": "2026-01",
+    "text": {
+      "en": "We presented a paper at SCIS 2026.",
+      "ja": "SCIS 2026 にて論文1件を発表しました。"
+    },
+    "showIn": [
+      "ja"
+    ]
+  }
+]

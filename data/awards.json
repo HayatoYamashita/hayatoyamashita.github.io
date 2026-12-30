@@ -1,0 +1,86 @@
+[
+  {
+    "date": "2026-10",
+    "name": {
+      "en": "CSS 2026 Best Paper Award",
+      "ja": "CSS2026最優秀論文賞"
+    },
+    "authors": {
+      "en": [
+        "Hayato Yamashita",
+        "Hayato Kimura",
+        "Atsushi Tanaka",
+        "Takanori Isobe"
+      ],
+      "ja": [
+        "山下 勇斗",
+        "木村 隼人",
+        "田中 篤",
+        "五十部 孝典"
+      ]
+    },
+    "paper": {
+      "en": "One Ciphertext, Two Views: Video Injection Attacks on Discord Group Calls",
+      "ja": "One Ciphertext, Two Views: Discordのグループ通話における映像注入攻撃"
+    },
+    "link": "https://www.iwsec.org/css/2026/award.html",
+    "showIn": [
+      "ja"
+    ]
+  },
+  {
+    "date": "2026-10",
+    "name": {
+      "en": "CSS 2026 Encouragement Award",
+      "ja": "CSS2026奨励賞"
+    },
+    "authors": {
+      "en": [
+        "Hayato Kimura",
+        "Hayato Yamashita",
+        "Takanori Isobe"
+      ],
+      "ja": [
+        "木村 隼人",
+        "山下 勇斗",
+        "五十部 孝典"
+      ]
+    },
+    "paper": {
+      "en": "Design of Efficient Symmetric-Key Covert Communication Exploiting the Non-Key-Committing Property of AEAD",
+      "ja": "AEADの非鍵コミット性を利用した効率的な共通鍵型秘密通信の設計"
+    },
+    "showIn": [
+      "ja"
+    ]
+  },
+  {
+    "date": "2026-05",
+    "name": {
+      "en": "SCIS Paper Award",
+      "ja": "SCIS論文賞"
+    },
+    "authors": {
+      "en": [
+        "Hayato Yamashita",
+        "Atsushi Tanaka",
+        "Hayato Kimura",
+        "Takanori Isobe"
+      ],
+      "ja": [
+        "山下 勇斗",
+        "田中 篤",
+        "木村 隼人",
+        "五十部 孝典"
+      ]
+    },
+    "paper": {
+      "en": "Malicious Audio Playback Attacks on Discord's End-to-End Encryption Exploiting the Lack of Key Commitment",
+      "ja": "鍵コミット性欠如を利用したDiscordのエンドツーエンド暗号化に対する不正音声再生攻撃"
+    },
+    "link": "https://www.ieice.org/ess/isec/award-SCIS.html",
+    "showIn": [
+      "ja"
+    ]
+  }
+]

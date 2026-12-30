@@ -1,0 +1,8 @@
+[
+  {
+    "date": "2026-11",
+    "event": "IWSEC 2026",
+    "type": { "en": "Invited Talk", "ja": "招待講演" },
+    "title": "One Ciphertext, Two Views: Key-Commitment Attacks on Discord's Group Calls"
+  }
+]
